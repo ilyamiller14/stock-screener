@@ -2753,5 +2753,10 @@
     "company_name": "Extra Space Storage Inc.",
     "sector": "Real Estate",
     "industry": "REIT - Industrial"
+  },
+  "WTW": {
+    "company_name": "Willis Towers Watson Public Limited Company",
+    "sector": "Financial Services",
+    "industry": "Insurance Brokers"
   }
 }
