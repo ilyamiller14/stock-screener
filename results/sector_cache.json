@@ -2758,5 +2758,15 @@
     "company_name": "Willis Towers Watson Public Limited Company",
     "sector": "Financial Services",
     "industry": "Insurance Brokers"
+  },
+  "FTV": {
+    "company_name": "Fortive Corporation",
+    "sector": "Technology",
+    "industry": "Scientific & Technical Instruments"
+  },
+  "PSA": {
+    "company_name": "Public Storage",
+    "sector": "Real Estate",
+    "industry": "REIT - Industrial"
   }
 }
