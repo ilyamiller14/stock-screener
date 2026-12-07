@@ -2768,5 +2768,30 @@
     "company_name": "Public Storage",
     "sector": "Real Estate",
     "industry": "REIT - Industrial"
+  },
+  "RCL": {
+    "company_name": "Royal Caribbean Cruises Ltd.",
+    "sector": "Consumer Cyclical",
+    "industry": "Travel Services"
+  },
+  "BCO": {
+    "company_name": "The Brink's Company",
+    "sector": "Industrials",
+    "industry": "Security & Protection Services"
+  },
+  "STE": {
+    "company_name": "STERIS plc",
+    "sector": "Healthcare",
+    "industry": "Medical Devices"
+  },
+  "CBRL": {
+    "company_name": "Cracker Barrel Old Country Store, Inc.",
+    "sector": "Consumer Cyclical",
+    "industry": "Restaurants"
+  },
+  "PPG": {
+    "company_name": "PPG Industries, Inc.",
+    "sector": "Basic Materials",
+    "industry": "Specialty Chemicals"
   }
 }
