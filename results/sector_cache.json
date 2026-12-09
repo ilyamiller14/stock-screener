@@ -2793,5 +2793,15 @@
     "company_name": "PPG Industries, Inc.",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals"
+  },
+  "SG": {
+    "company_name": "Sweetgreen, Inc.",
+    "sector": "Consumer Cyclical",
+    "industry": "Restaurants"
+  },
+  "FDS": {
+    "company_name": "FactSet Research Systems Inc.",
+    "sector": "Financial Services",
+    "industry": "Financial Data & Stock Exchanges"
   }
 }
