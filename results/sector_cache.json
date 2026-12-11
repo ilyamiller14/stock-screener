@@ -2803,5 +2803,15 @@
     "company_name": "FactSet Research Systems Inc.",
     "sector": "Financial Services",
     "industry": "Financial Data & Stock Exchanges"
+  },
+  "NDAQ": {
+    "company_name": "Nasdaq, Inc.",
+    "sector": "Financial Services",
+    "industry": "Financial Data & Stock Exchanges"
+  },
+  "VRDN": {
+    "company_name": "Viridian Therapeutics, Inc.",
+    "sector": "Healthcare",
+    "industry": "Biotechnology"
   }
 }
