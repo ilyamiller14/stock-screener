@@ -2813,5 +2813,10 @@
     "company_name": "Viridian Therapeutics, Inc.",
     "sector": "Healthcare",
     "industry": "Biotechnology"
+  },
+  "UPBD": {
+    "company_name": "Upbound Group, Inc.",
+    "sector": "Technology",
+    "industry": "Software - Application"
   }
 }
