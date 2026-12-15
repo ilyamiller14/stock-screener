@@ -2818,5 +2818,35 @@
     "company_name": "Upbound Group, Inc.",
     "sector": "Technology",
     "industry": "Software - Application"
+  },
+  "CALY": {
+    "company_name": "Callaway Golf Company",
+    "sector": "Consumer Cyclical",
+    "industry": "Leisure"
+  },
+  "VRNS": {
+    "company_name": "Varonis Systems, Inc.",
+    "sector": "Technology",
+    "industry": "Software - Infrastructure"
+  },
+  "AWK": {
+    "company_name": "American Water Works Company, Inc.",
+    "sector": "Utilities",
+    "industry": "Utilities - Regulated Water"
+  },
+  "BBIO": {
+    "company_name": "BridgeBio Pharma, Inc.",
+    "sector": "Healthcare",
+    "industry": "Biotechnology"
+  },
+  "LYV": {
+    "company_name": "Live Nation Entertainment, Inc.",
+    "sector": "Communication Services",
+    "industry": "Entertainment"
+  },
+  "DG": {
+    "company_name": "Dollar General Corporation",
+    "sector": "Consumer Defensive",
+    "industry": "Discount Stores"
   }
 }
