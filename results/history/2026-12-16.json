@@ -1,0 +1,113 @@
+{
+  "run_date": "2026-12-16",
+  "run_timestamp": "2026-12-16T03:03:07Z",
+  "scorer_version": "2.0",
+  "scorer_revised_at": "2026-05-15",
+  "screened_count": 2297,
+  "qualifying_count": 0,
+  "top_picks": [],
+  "macro": {
+    "etfs": [],
+    "ratios": [
+      {
+        "pair": "IWM/SPY",
+        "name": "Small Cap / Large Cap",
+        "rising": "Small-cap leadership",
+        "falling": "Large-cap dominance",
+        "interest_score": 70,
+        "narrative": "Breaking below support at 0.38 (5 touches)",
+        "sr_levels": [
+          {
+            "price": 0.3847,
+            "touches": 7,
+            "type": "resistance"
+          },
+          {
+            "price": 0.3918,
+            "touches": 6,
+            "type": "resistance"
+          },
+          {
+            "price": 0.3753,
+            "touches": 5,
+            "type": "resistance"
+          },
+          {
+            "price": 0.3658,
+            "touches": 3,
+            "type": "support"
+          }
+        ],
+        "rsi": 53.2,
+        "chart_url": "https://raw.githubusercontent.com/ilyamiller14/stock-screener/main/results/charts/ratio_IWM_SPY_2026-12-16.png",
+        "chart_generated": true
+      },
+      {
+        "pair": "XLY/XLP",
+        "name": "Discretionary / Staples",
+        "rising": "Risk appetite",
+        "falling": "Defensive rotation",
+        "interest_score": 55,
+        "narrative": "Breaking above resistance at 1.28 (4 touches)",
+        "sr_levels": [
+          {
+            "price": 1.3664,
+            "touches": 11,
+            "type": "resistance"
+          },
+          {
+            "price": 1.3266,
+            "touches": 8,
+            "type": "resistance"
+          },
+          {
+            "price": 1.2806,
+            "touches": 4,
+            "type": "support"
+          },
+          {
+            "price": 1.4182,
+            "touches": 4,
+            "type": "resistance"
+          },
+          {
+            "price": 1.4683,
+            "touches": 4,
+            "type": "resistance"
+          }
+        ],
+        "rsi": 49.7,
+        "chart_url": "https://raw.githubusercontent.com/ilyamiller14/stock-screener/main/results/charts/ratio_XLY_XLP_2026-12-16.png",
+        "chart_generated": true
+      },
+      {
+        "pair": "HYG/TLT",
+        "name": "High Yield / Treasuries",
+        "rising": "Credit confidence",
+        "falling": "Flight to safety",
+        "interest_score": 55,
+        "narrative": "Breaking below support at 0.93 (12 touches)",
+        "sr_levels": [
+          {
+            "price": 0.931,
+            "touches": 12,
+            "type": "resistance"
+          },
+          {
+            "price": 0.907,
+            "touches": 10,
+            "type": "support"
+          },
+          {
+            "price": 0.9597,
+            "touches": 8,
+            "type": "resistance"
+          }
+        ],
+        "rsi": 35.1,
+        "chart_url": "https://raw.githubusercontent.com/ilyamiller14/stock-screener/main/results/charts/ratio_HYG_TLT_2026-12-16.png",
+        "chart_generated": true
+      }
+    ]
+  }
+}
