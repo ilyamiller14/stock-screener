@@ -2868,5 +2868,20 @@
     "company_name": "Navan, Inc.",
     "sector": "Technology",
     "industry": "Software - Application"
+  },
+  "LIVN": {
+    "company_name": "LivaNova PLC",
+    "sector": "Healthcare",
+    "industry": "Medical Devices"
+  },
+  "ARDT": {
+    "company_name": "Ardent Health, Inc.",
+    "sector": "Healthcare",
+    "industry": "Medical Care Facilities"
+  },
+  "AZTA": {
+    "company_name": "Azenta, Inc.",
+    "sector": "Healthcare",
+    "industry": "Medical Instruments & Supplies"
   }
 }
