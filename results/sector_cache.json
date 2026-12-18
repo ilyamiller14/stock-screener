@@ -2883,5 +2883,10 @@
     "company_name": "Azenta, Inc.",
     "sector": "Healthcare",
     "industry": "Medical Instruments & Supplies"
+  },
+  "DLTR": {
+    "company_name": "Dollar Tree, Inc.",
+    "sector": "Consumer Defensive",
+    "industry": "Discount Stores"
   }
 }
