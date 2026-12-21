@@ -2888,5 +2888,10 @@
     "company_name": "Dollar Tree, Inc.",
     "sector": "Consumer Defensive",
     "industry": "Discount Stores"
+  },
+  "ALH": {
+    "company_name": "Alliance Laundry Holdings Inc.",
+    "sector": "Consumer Cyclical",
+    "industry": "Furnishings, Fixtures & Appliances"
   }
 }
