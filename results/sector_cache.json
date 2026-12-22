@@ -2893,5 +2893,10 @@
     "company_name": "Alliance Laundry Holdings Inc.",
     "sector": "Consumer Cyclical",
     "industry": "Furnishings, Fixtures & Appliances"
+  },
+  "DRI": {
+    "company_name": "Darden Restaurants, Inc.",
+    "sector": "Consumer Cyclical",
+    "industry": "Restaurants"
   }
 }
