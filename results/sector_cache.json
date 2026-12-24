@@ -2898,5 +2898,15 @@
     "company_name": "Darden Restaurants, Inc.",
     "sector": "Consumer Cyclical",
     "industry": "Restaurants"
+  },
+  "TKO": {
+    "company_name": "TKO Group Holdings, Inc.",
+    "sector": "Communication Services",
+    "industry": "Entertainment"
+  },
+  "MIRM": {
+    "company_name": "Mirum Pharmaceuticals, Inc.",
+    "sector": "Healthcare",
+    "industry": "Biotechnology"
   }
 }
