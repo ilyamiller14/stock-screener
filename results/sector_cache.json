@@ -2908,5 +2908,10 @@
     "company_name": "Mirum Pharmaceuticals, Inc.",
     "sector": "Healthcare",
     "industry": "Biotechnology"
+  },
+  "CDW": {
+    "company_name": "CDW Corporation",
+    "sector": "Technology",
+    "industry": "Information Technology Services"
   }
 }
